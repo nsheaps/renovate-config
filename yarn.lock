@@ -760,9 +760,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@containerbase/base@npm:14.62.0":
-  version: 14.62.0
-  resolution: "@containerbase/base@npm:14.62.0"
+"@containerbase/base@npm:14.66.2":
+  version: 14.66.2
+  resolution: "@containerbase/base@npm:14.66.2"
   dependencies:
     semver: "npm:^7.8.5"
   peerDependencies:
@@ -770,7 +770,7 @@ __metadata:
   peerDependenciesMeta:
     zod:
       optional: true
-  checksum: 10c0/45934a4392f8ccd98aa913be9da830d6531b82dfc4fe48660a01bbd7f79284e837f4b5d5eb8b20a9ba162be1dcd879da370e7f72a63ae086d2385644b38265ab
+  checksum: 10c0/7f67ca929dce25ddcea0620e3110e092570fd44a7008fc7228b28a6dedb6d01b39c9a0aae170fa9fb1a33b4198f9dcdea181118ec07ffe8a171abd3a4e386736
   languageName: node
   linkType: hard
 
@@ -942,7 +942,7 @@ __metadata:
   resolution: "@nsheaps/renovate-config@workspace:."
   dependencies:
     "@biomejs/biome": "npm:~2.6.5"
-    renovate: "npm:~44.210.0"
+    renovate: "npm:~44.216.5"
   languageName: unknown
   linkType: soft
 
@@ -1242,10 +1242,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@opentelemetry/semantic-conventions@npm:1.43.0, @opentelemetry/semantic-conventions@npm:^1.41.1":
-  version: 1.43.0
-  resolution: "@opentelemetry/semantic-conventions@npm:1.43.0"
-  checksum: 10c0/ea4b4b07c9414b0c5e7ce7349f608cb2572d16922d96077fb0882b59f173ec9b94aada74896bd5dd4aeb1759924503bd5a34b6dc2847a84c36f71626a0578ec4
+"@opentelemetry/semantic-conventions@npm:1.44.0":
+  version: 1.44.0
+  resolution: "@opentelemetry/semantic-conventions@npm:1.44.0"
+  checksum: 10c0/38ce72dfe254e16177903cc42475eecdfd312d20487133a84d1ab8d97c452acabb186e0069ddcd9a8ba1f65d76535dfec670ce059ef4265f8f29fc395b0db5f0
   languageName: node
   linkType: hard
 
@@ -1260,6 +1260,13 @@ __metadata:
   version: 1.37.0
   resolution: "@opentelemetry/semantic-conventions@npm:1.37.0"
   checksum: 10c0/ddce99f36e390603d6bbc556a50c070e41303d764a830808a4c451f02f4e6a3d989dbde8bcfac15e4e5bba13686b36c6664a323321c9259f9030eb70522a7c68
+  languageName: node
+  linkType: hard
+
+"@opentelemetry/semantic-conventions@npm:^1.41.1":
+  version: 1.43.0
+  resolution: "@opentelemetry/semantic-conventions@npm:1.43.0"
+  checksum: 10c0/ea4b4b07c9414b0c5e7ce7349f608cb2572d16922d96077fb0882b59f173ec9b94aada74896bd5dd4aeb1759924503bd5a34b6dc2847a84c36f71626a0578ec4
   languageName: node
   linkType: hard
 
@@ -1518,17 +1525,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@renovatebot/base-image@npm:13.155.0":
-  version: 13.155.0
-  resolution: "@renovatebot/base-image@npm:13.155.0"
+"@renovatebot/base-image@npm:13.160.4":
+  version: 13.160.4
+  resolution: "@renovatebot/base-image@npm:13.160.4"
   dependencies:
-    "@containerbase/base": "npm:14.62.0"
+    "@containerbase/base": "npm:14.66.2"
   peerDependencies:
     zod: ^4.0.0
   peerDependenciesMeta:
     zod:
       optional: true
-  checksum: 10c0/d6dcffab478655a657cc0f5758d2db007085ea2686bfdc1459302a721a8e95602374a918981b7b9e02cbbca2f5b3fbba8d49b323857d5c8fd33f800a5bfaa382
+  checksum: 10c0/cf41c3291b146a88e76bf548459d3accd0eaac284ff71e973e7d4917c55af2930ced3f3610ad955dea44a0dae161dcd52d948d5869a285b47205983b66236536
   languageName: node
   linkType: hard
 
@@ -3329,18 +3336,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"gaxios@npm:^7.1.3":
-  version: 7.3.1
-  resolution: "gaxios@npm:7.3.1"
-  dependencies:
-    extend: "npm:^3.0.2"
-    https-proxy-agent: "npm:^7.0.1"
-    node-fetch: "npm:^3.3.2"
-  checksum: 10c0/64719a771c5ffa631b33d18b144253596f69d98fa3123c3864f7b66947bb1406fb98a4690bd7e11c651d2ee3f57b60b23814cc4a7dbd62d043eab9fa3df60f96
-  languageName: node
-  linkType: hard
-
-"gaxios@npm:^8.3.0":
+"gaxios@npm:^8.3.1":
   version: 8.3.3
   resolution: "gaxios@npm:8.3.3"
   dependencies:
@@ -3362,14 +3358,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"gcp-metadata@npm:^9.0.0":
-  version: 9.1.0
-  resolution: "gcp-metadata@npm:9.1.0"
+"gcp-metadata@npm:^9.2.1":
+  version: 9.2.3
+  resolution: "gcp-metadata@npm:9.2.3"
   dependencies:
-    gaxios: "npm:^7.1.3"
-    google-logging-utils: "npm:^2.0.0"
+    gaxios: "npm:^8.3.1"
+    google-logging-utils: "npm:^2.1.0"
     json-bigint: "npm:^1.0.0"
-  checksum: 10c0/7241f9509cbbe4990604a5c44d50ce8722d98484bc8e31615766a2a81dfe9c29912ed2d4f44861ec4e86c34cfb52eff89703ea8f991595a8f1b14e6790a3db39
+  checksum: 10c0/86c4fc28edd923ddd7c3a05b986cda1f395a12a9c090bb8d5e094f8330fca48c3a2b34f40c69752effdb72f05f8cf28e52dcba05052d57472302abb0abdade84
   languageName: node
   linkType: hard
 
@@ -3537,17 +3533,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"google-auth-library@npm:11.3.1":
-  version: 11.3.1
-  resolution: "google-auth-library@npm:11.3.1"
+"google-auth-library@npm:11.3.2":
+  version: 11.3.2
+  resolution: "google-auth-library@npm:11.3.2"
   dependencies:
     base64-js: "npm:^1.3.0"
     ecdsa-sig-formatter: "npm:^1.0.11"
-    gaxios: "npm:^8.3.0"
-    gcp-metadata: "npm:^9.0.0"
-    google-logging-utils: "npm:^2.0.0"
+    gaxios: "npm:^8.3.1"
+    gcp-metadata: "npm:^9.2.1"
+    google-logging-utils: "npm:^2.1.0"
     jws: "npm:^4.0.0"
-  checksum: 10c0/db72e7977fdb965312c5fc4696451f500e548607e413cac4a63e3c5ce37097e3c387cf43a1eb35ad8dbbbc4934b37370ffa0eda8a07dbe8e446c6b057a1af983
+  checksum: 10c0/f049a897fbe77eda10e640b7ae4804aab611b9618d33e47080925f32a348b98d352a7932f147c14f0aaf1567583acadb692d8bf863e267201bb5d3e86a61409f
   languageName: node
   linkType: hard
 
@@ -3558,10 +3554,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"google-logging-utils@npm:^2.0.0":
-  version: 2.0.1
-  resolution: "google-logging-utils@npm:2.0.1"
-  checksum: 10c0/f8926ef09ad94e2c9f0bca4c455e300f610a7b13da6fb055aecaab79975fc0fe0d308241063da9bdbfc19cf450088258a3c4c7ce5ffdf79c77d74c71a9427881
+"google-logging-utils@npm:^2.1.0":
+  version: 2.3.0
+  resolution: "google-logging-utils@npm:2.3.0"
+  checksum: 10c0/850032d084bfdf0497154b20d65884cf92c213343eea6f61247c8330c55cb772c765e5ff22541ef7cbe391e6d9c567b6aaa8963aab2c205f157697963735fc79
   languageName: node
   linkType: hard
 
@@ -5707,9 +5703,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"renovate@npm:~44.210.0":
-  version: 44.210.2
-  resolution: "renovate@npm:44.210.2"
+"renovate@npm:~44.216.5":
+  version: 44.216.6
+  resolution: "renovate@npm:44.216.6"
   dependencies:
     "@aws-sdk/client-codecommit": "npm:3.1139.0"
     "@aws-sdk/client-ec2": "npm:3.1139.0"
@@ -5738,11 +5734,11 @@ __metadata:
     "@opentelemetry/resource-detector-github": "npm:0.34.0"
     "@opentelemetry/resources": "npm:3.0.0"
     "@opentelemetry/sdk-trace": "npm:3.0.0"
-    "@opentelemetry/semantic-conventions": "npm:1.43.0"
+    "@opentelemetry/semantic-conventions": "npm:1.44.0"
     "@pnpm/parse-overrides": "npm:1001.0.4"
     "@qnighy/marshal": "npm:0.1.3"
     "@redis/client": "npm:6.3.0"
-    "@renovatebot/base-image": "npm:13.155.0"
+    "@renovatebot/base-image": "npm:13.160.4"
     "@renovatebot/detect-tools": "npm:5.0.0"
     "@renovatebot/good-enough-parser": "npm:4.0.3"
     "@renovatebot/osv-offline": "npm:4.5.10"
@@ -5783,7 +5779,7 @@ __metadata:
     github-url-from-git: "npm:1.5.0"
     glob: "npm:13.0.6"
     global-agent: "npm:3.0.0"
-    google-auth-library: "npm:11.3.1"
+    google-auth-library: "npm:11.3.2"
     got: "npm:16.1.0"
     graph-data-structure: "npm:4.5.0"
     handlebars: "npm:4.7.10"
@@ -5843,7 +5839,7 @@ __metadata:
   bin:
     renovate: dist/renovate.js
     renovate-config-validator: dist/config-validator.js
-  checksum: 10c0/2345f523b79a15a35fdd358f3c3b0ac576ea9f2edbecef731c8effad870b41e103c96a5e22110e67e71d77bbd4caf59200fa25bb08eeb3282054c8806c8d89f7
+  checksum: 10c0/4ce7e4434b55c20c87dafe03c34bd83c2a51599d593b28ee678e7d81fbd4419450c799c8f6ca539c6164c975ac34ff82a0d4bc522bca60d1ad140945b56d0092
   languageName: node
   linkType: hard
 
