@@ -253,7 +253,7 @@ realpath.absolute() {
       REPLY="${REPLY%/}/$1"
       shift
       ;;
-    esac done
+    esac; done
   ${eg:+shopt -u $eg}
 }
 # ---
