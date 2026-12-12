@@ -14,6 +14,6 @@
   },
   "devDependencies": {
     "@biomejs/biome": "~2.6.7",
-    "renovate": "~44.227.4"
+    "renovate": "~44.235.1"
   }
 }
