@@ -633,7 +633,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@biomejs/biome@npm:~2.6.6":
+"@biomejs/biome@npm:~2.6.7":
   version: 2.6.10
   resolution: "@biomejs/biome@npm:2.6.10"
   dependencies:
@@ -941,7 +941,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@nsheaps/renovate-config@workspace:."
   dependencies:
-    "@biomejs/biome": "npm:~2.6.6"
+    "@biomejs/biome": "npm:~2.6.7"
     renovate: "npm:~44.227.4"
   languageName: unknown
   linkType: soft
