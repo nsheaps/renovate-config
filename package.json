@@ -2,7 +2,7 @@
   "name": "@nsheaps/renovate-config",
   "packageManager": "yarn@4.19.0",
   "engines": {
-    "node": ">=26.13.1"
+    "node": ">=26.14.0"
   },
   "scripts": {
     "check": "yarn run check:lint && yarn run check:format",
